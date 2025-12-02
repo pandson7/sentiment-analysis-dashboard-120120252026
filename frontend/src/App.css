@@ -1,0 +1,430 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 2rem;
+}
+
+.nav-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-tabs button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #4a5568;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.nav-tabs button:hover {
+  background-color: #2d3748;
+}
+
+.nav-tabs button.active {
+  background-color: #3182ce;
+}
+
+.App-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Feedback Form Styles */
+.feedback-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.feedback-form h2 {
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #4a5568;
+}
+
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 5px;
+  font-size: 16px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3182ce;
+}
+
+.character-count {
+  text-align: right;
+  font-size: 14px;
+  color: #718096;
+  margin-top: 5px;
+}
+
+.message {
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.message.success {
+  background-color: #c6f6d5;
+  color: #22543d;
+  border: 1px solid #9ae6b4;
+}
+
+.message.error {
+  background-color: #fed7d7;
+  color: #742a2a;
+  border: 1px solid #fc8181;
+}
+
+button {
+  background-color: #3182ce;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #2c5282;
+}
+
+button:disabled {
+  background-color: #a0aec0;
+  cursor: not-allowed;
+}
+
+/* Dashboard Styles */
+.dashboard {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.dashboard h2 {
+  margin-bottom: 30px;
+  color: #2d3748;
+}
+
+.stats-overview {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: #f7fafc;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1;
+}
+
+.stat-card h3 {
+  margin: 0 0 10px 0;
+  color: #4a5568;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.sentiment-distribution {
+  margin-bottom: 30px;
+}
+
+.sentiment-distribution h3 {
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+.sentiment-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sentiment-bar {
+  position: relative;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.sentiment-bar.positive .bar-label {
+  color: #22543d;
+}
+
+.sentiment-bar.neutral .bar-label {
+  color: #2d3748;
+}
+
+.sentiment-bar.negative .bar-label {
+  color: #742a2a;
+}
+
+.bar-fill {
+  height: 20px;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.sentiment-bar.positive .bar-fill {
+  background-color: #48bb78;
+}
+
+.sentiment-bar.neutral .bar-fill {
+  background-color: #4299e1;
+}
+
+.sentiment-bar.negative .bar-fill {
+  background-color: #f56565;
+}
+
+.recent-feedback h3 {
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+.feedback-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-item {
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #e2e8f0;
+}
+
+.feedback-item.positive {
+  background-color: #f0fff4;
+  border-left-color: #48bb78;
+}
+
+.feedback-item.neutral {
+  background-color: #f7fafc;
+  border-left-color: #4299e1;
+}
+
+.feedback-item.negative {
+  background-color: #fff5f5;
+  border-left-color: #f56565;
+}
+
+.feedback-text {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.feedback-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #718096;
+}
+
+.sentiment {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.feedback-item.positive .sentiment {
+  color: #22543d;
+}
+
+.feedback-item.neutral .sentiment {
+  color: #2d3748;
+}
+
+.feedback-item.negative .sentiment {
+  color: #742a2a;
+}
+
+/* Feedback List Styles */
+.feedback-list {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.feedback-list h2 {
+  margin-bottom: 30px;
+  color: #2d3748;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.search-box input {
+  padding: 10px;
+  border: 2px solid #e2e8f0;
+  border-radius: 5px;
+  width: 300px;
+}
+
+.sentiment-filter select {
+  padding: 10px;
+  border: 2px solid #e2e8f0;
+  border-radius: 5px;
+}
+
+.feedback-count {
+  margin-bottom: 20px;
+  color: #718096;
+  font-size: 14px;
+}
+
+.feedback-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #718096;
+}
+
+.feedback-id {
+  font-family: monospace;
+}
+
+.feedback-status {
+  text-transform: capitalize;
+  font-weight: bold;
+}
+
+.feedback-analysis {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.sentiment-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.sentiment-badge.positive {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.sentiment-badge.neutral {
+  background-color: #bee3f8;
+  color: #2c5282;
+}
+
+.sentiment-badge.negative {
+  background-color: #fed7d7;
+  color: #742a2a;
+}
+
+.confidence-score {
+  font-size: 14px;
+  color: #718096;
+}
+
+.pending-analysis {
+  font-style: italic;
+  color: #a0aec0;
+}
+
+/* Common Styles */
+.loading, .error, .empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #718096;
+}
+
+.error {
+  color: #742a2a;
+}
+
+.refresh-btn {
+  margin-top: 20px;
+  background-color: #4299e1;
+}
+
+.refresh-btn:hover {
+  background-color: #3182ce;
+}
+
+@media (max-width: 768px) {
+  .App-main {
+    padding: 10px;
+  }
+  
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .search-box input {
+    width: 100%;
+  }
+  
+  .stats-overview {
+    flex-direction: column;
+  }
+  
+  .feedback-header {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
